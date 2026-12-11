@@ -100,8 +100,8 @@ const FlickrGallery = () => {
 
   useEffect(() => {
     const fetchFlickrData = async () => {
-      const apiKey = process.env.REACT_APP_FLICKR_API_KEY;
-      const userId = process.env.REACT_APP_FLICKR_USER_ID;
+      const apiKey = import.meta.env.REACT_APP_FLICKR_API_KEY;
+      const userId = import.meta.env.REACT_APP_FLICKR_USER_ID;
       const url = `https://api.flickr.com/services/rest/?method=flickr.people.getPublicPhotos&api_key=${apiKey}&user_id=${userId}&format=json&nojsoncallback=1`;
 
       const response = await fetch(url);

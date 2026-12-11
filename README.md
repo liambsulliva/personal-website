@@ -1,6 +1,6 @@
 # Personal Website
 
-This is the code for my personal website. It is built using React and deployed via Vercel.
+This is the code for my personal website. It is built with React and Vite and deployed via Vercel.
 
 ## Features
 
@@ -20,5 +20,6 @@ This is the code for my personal website. It is built using React and deployed v
 ## Dependencies
 
 - React
+- Vite
 - Dotenv
 - jQuery
