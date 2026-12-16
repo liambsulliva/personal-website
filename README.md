@@ -1,6 +1,6 @@
 # Personal Website
 
-This is the code for my personal website. It is built with React and Vite and deployed via Vercel.
+This is the code for the first version of my personal website. It is built with React and Vite and deployed via Vercel. The current version is at [liambsullivan.com](https://liambsullivan.com).
 
 ## Features
 
@@ -13,7 +13,7 @@ This is the code for my personal website. It is built with React and Vite and de
 
 ## Usage
 
-1. Open the website in your browser by navigating to `https://liambsullivan.com`.
+1. Open the website in your browser by navigating to `https://v1.liambsullivan.com`.
 2. Use the navigation bar to explore different pages.
 3. Fill out the contact form on the Contact page to send a message.
 
